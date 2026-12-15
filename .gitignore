@@ -1,0 +1,62 @@
+# Visual Studio / .NET
+.vs/
+**/bin/
+**/obj/
+**/out/
+**/Debug/
+**/Release/
+**/x64/
+**/x86/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.sln.ide
+
+# Build and test output
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.log
+*.tmp
+*.cache
+
+# NuGet
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+.nuget/
+
+# ASP.NET Core / local configuration
+appsettings.*.local.json
+secrets.json
+
+# Publish output
+**/publish/
+**/Published/
+
+# SQL Server Database Project / SSDT generated files
+*.dbmdl
+*.jfm
+*.publish.xml.user
+*.publishsettings
+*.dacpac
+*.bacpac
+
+# Entity Framework / local database files
+*.mdf
+*.ldf
+*.sqlite
+*.db
+
+# Docker / container tooling
+**/.docker/
+docker-compose.override.yml
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
